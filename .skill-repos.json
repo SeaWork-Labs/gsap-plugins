@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "这套官方 GSAP 插件集合提供关键动画工具，包括 ScrollToPlugin、Flip、Draggable、SplitText、SVG 和 Physics。它扩展了 GreenSock 核心能力，帮助开发者构建复杂、高性能的 Web 动画和交互体验，并保证质量与可靠性。"
+}
